@@ -1,0 +1,1730 @@
+{
+  "file": "/models/exhibit-v1.glb",
+  "bytes": 1209500,
+  "triangles": 65527,
+  "sourceAssets": [
+    {
+      "name": "BodyParts3D 4.0 PART-OF OBJ archive",
+      "source": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "licenseNotice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    },
+    {
+      "name": "Anatomy Explorer organs.glb",
+      "source": "https://anatomy-explorer-arian.netlify.app/models/organs.glb",
+      "bytes": 1310144,
+      "sha256": "597f93129e9cdf6c0eb0217c784b6e368eafd06dc5ae5f5004cb9446a82296ed",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Z-Anatomy, Gauthier Kervyn and Marcin Zielinski, CC BY-SA 4.0. Anatomy Explorer conversion, ArianArsenal, CC BY-SA 4.0. Derived from BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan.",
+      "licenseNotice": "https://github.com/ArianArsenal/anatomy-explorer/blob/main/CREDITS.md",
+      "upstreamLicenseNotice": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/master/License.txt"
+    }
+  ],
+  "combinedAssetLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": [
+    "Selected named source meshes. Excluded separately credited brain, kidney and inner-ear meshes.",
+    "Aligned archive coordinates to the Z-Anatomy frame using trachea and digestive landmarks. Grouped, welded, simplified and recalculated normals.",
+    "Clipped the skin mesh to the outer side for the cutaway and omitted the frontal pelvic exterior. Recolored tissues using texture-free materials."
+  ],
+  "parts": [
+    {
+      "id": "skin",
+      "sourceTriangles": 89915,
+      "triangles": 14000,
+      "relativeSimplificationError": 0.0003396848333068192,
+      "center": [
+        -0.17100300593301654,
+        0.8484834069386125,
+        0.0027648955583572388
+      ],
+      "inputs": [
+        {
+          "file": "FJ2810.obj",
+          "name": "Skin",
+          "concept": "FMA7163",
+          "bytes": 14465268,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "ribs",
+      "sourceTriangles": 177730,
+      "triangles": 3500,
+      "relativeSimplificationError": 0.003837891388684511,
+      "center": [
+        -0.0008075013756752014,
+        1.2565150260925293,
+        0.010905984789133072
+      ],
+      "inputs": [
+        {
+          "file": "FJ3225.obj",
+          "name": "Left tenth rib",
+          "concept": "FMA8472",
+          "bytes": 431942,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3226.obj",
+          "name": "Left eleventh rib",
+          "concept": "FMA8532",
+          "bytes": 304040,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3227.obj",
+          "name": "Left twelfth rib",
+          "concept": "FMA8534",
+          "bytes": 170757,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3228.obj",
+          "name": "Left first rib",
+          "concept": "FMA7987",
+          "bytes": 200612,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3229.obj",
+          "name": "Left second rib",
+          "concept": "FMA8012",
+          "bytes": 354996,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3230.obj",
+          "name": "Left third rib",
+          "concept": "FMA8039",
+          "bytes": 459797,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3231.obj",
+          "name": "Left fourth rib",
+          "concept": "FMA8148",
+          "bytes": 564299,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3232.obj",
+          "name": "Left fifth rib",
+          "concept": "FMA8093",
+          "bytes": 622152,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3233.obj",
+          "name": "Left sixth rib",
+          "concept": "FMA8202",
+          "bytes": 657075,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3234.obj",
+          "name": "Left seventh rib",
+          "concept": "FMA8256",
+          "bytes": 642173,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3235.obj",
+          "name": "Left eighth rib",
+          "concept": "FMA8310",
+          "bytes": 532548,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3236.obj",
+          "name": "Left ninth rib",
+          "concept": "FMA8391",
+          "bytes": 481552,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3330.obj",
+          "name": "Right tenth rib",
+          "concept": "FMA8445",
+          "bytes": 434571,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3331.obj",
+          "name": "Right eleventh rib",
+          "concept": "FMA8531",
+          "bytes": 306486,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3332.obj",
+          "name": "Right twelfth rib",
+          "concept": "FMA8533",
+          "bytes": 172157,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3334.obj",
+          "name": "Right first rib",
+          "concept": "FMA7857",
+          "bytes": 202108,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3336.obj",
+          "name": "Right second rib",
+          "concept": "FMA7882",
+          "bytes": 358113,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3338.obj",
+          "name": "Right third rib",
+          "concept": "FMA7909",
+          "bytes": 463291,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3340.obj",
+          "name": "Right fourth rib",
+          "concept": "FMA7957",
+          "bytes": 567201,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3342.obj",
+          "name": "Right fifth rib",
+          "concept": "FMA8066",
+          "bytes": 626938,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3344.obj",
+          "name": "Right sixth rib",
+          "concept": "FMA8175",
+          "bytes": 661610,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3346.obj",
+          "name": "Right seventh rib",
+          "concept": "FMA8229",
+          "bytes": 647194,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3347.obj",
+          "name": "Right eighth rib",
+          "concept": "FMA8283",
+          "bytes": 535547,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3348.obj",
+          "name": "Right ninth rib",
+          "concept": "FMA8364",
+          "bytes": 484965,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3178.obj",
+          "name": "Body of sternum",
+          "concept": "FMA7487",
+          "bytes": 374058,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3237.obj",
+          "name": "Left clavicle",
+          "concept": "FMA13323",
+          "bytes": 69475,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3362.obj",
+          "name": "Right clavicle",
+          "concept": "FMA13322",
+          "bytes": 68087,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "sourceTriangles": 168650,
+      "triangles": 6400,
+      "relativeSimplificationError": 0.0017250289674848318,
+      "center": [
+        0.0001544952392578125,
+        0.7726372819161043,
+        -0.005769461393356323
+      ],
+      "inputs": [
+        {
+          "file": "FJ3154.obj",
+          "name": "Tenth thoracic vertebra",
+          "concept": "FMA10037",
+          "bytes": 181439,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3155.obj",
+          "name": "Eleventh thoracic vertebra",
+          "concept": "FMA10059",
+          "bytes": 177835,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3156.obj",
+          "name": "Twelfth thoracic vertebra",
+          "concept": "FMA10081",
+          "bytes": 181419,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3157.obj",
+          "name": "First lumbar vertebra",
+          "concept": "FMA13072",
+          "bytes": 193564,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3158.obj",
+          "name": "First thoracic vertebra",
+          "concept": "FMA9165",
+          "bytes": 113941,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3159.obj",
+          "name": "Second lumbar vertebra",
+          "concept": "FMA13073",
+          "bytes": 213782,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3160.obj",
+          "name": "Second thoracic vertebra",
+          "concept": "FMA9187",
+          "bytes": 126338,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3161.obj",
+          "name": "Third cervical vertebra",
+          "concept": "FMA12521",
+          "bytes": 139338,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3162.obj",
+          "name": "Third lumbar vertebra",
+          "concept": "FMA13074",
+          "bytes": 214125,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3163.obj",
+          "name": "Third thoracic vertebra",
+          "concept": "FMA9209",
+          "bytes": 130302,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3164.obj",
+          "name": "Fourth cervical vertebra",
+          "concept": "FMA12522",
+          "bytes": 161257,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3165.obj",
+          "name": "Fourth lumbar vertebra",
+          "concept": "FMA13075",
+          "bytes": 229568,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3166.obj",
+          "name": "Fourth thoracic vertebra",
+          "concept": "FMA9248",
+          "bytes": 133644,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3167.obj",
+          "name": "Fifth cervical vertebra",
+          "concept": "FMA12523",
+          "bytes": 158623,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3168.obj",
+          "name": "Fifth lumbar vertebra",
+          "concept": "FMA13076",
+          "bytes": 251899,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3169.obj",
+          "name": "Fifth thoracic vertebra",
+          "concept": "FMA9922",
+          "bytes": 147679,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3170.obj",
+          "name": "Sixth cervical vertebra",
+          "concept": "FMA12524",
+          "bytes": 161797,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3171.obj",
+          "name": "Sixth thoracic vertebra",
+          "concept": "FMA9945",
+          "bytes": 148856,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3172.obj",
+          "name": "Seventh cervical vertebra",
+          "concept": "FMA12525",
+          "bytes": 133124,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3173.obj",
+          "name": "Seventh thoracic vertebra",
+          "concept": "FMA9968",
+          "bytes": 167381,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3174.obj",
+          "name": "Eighth thoracic vertebra",
+          "concept": "FMA9991",
+          "bytes": 157208,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3175.obj",
+          "name": "Ninth thoracic vertebra",
+          "concept": "FMA10014",
+          "bytes": 165883,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3176.obj",
+          "name": "Atlas",
+          "concept": "FMA12519",
+          "bytes": 148442,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3177.obj",
+          "name": "Axis",
+          "concept": "FMA12520",
+          "bytes": 161664,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3279.obj",
+          "name": "Left scapula",
+          "concept": "FMA13396",
+          "bytes": 1865504,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3384.obj",
+          "name": "Right scapula",
+          "concept": "FMA13395",
+          "bytes": 1743534,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3393.obj",
+          "name": "Sacrum",
+          "concept": "FMA16202",
+          "bytes": 654644,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3152.obj",
+          "name": "Right hip bone",
+          "concept": "FMA16586",
+          "bytes": 149152,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3240.obj",
+          "name": "Left first metacarpal bone",
+          "concept": "FMA24465",
+          "bytes": 34289,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3241.obj",
+          "name": "Left first metatarsal bone",
+          "concept": "FMA24508",
+          "bytes": 70740,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3243.obj",
+          "name": "Left second metacarpal bone",
+          "concept": "FMA24467",
+          "bytes": 46895,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3244.obj",
+          "name": "Left second metatarsal bone",
+          "concept": "FMA24510",
+          "bytes": 51343,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3246.obj",
+          "name": "Left third metacarpal bone",
+          "concept": "FMA24469",
+          "bytes": 43394,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3247.obj",
+          "name": "Left third metatarsal bone",
+          "concept": "FMA24512",
+          "bytes": 46913,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3249.obj",
+          "name": "Left fourth metacarpal bone",
+          "concept": "FMA24471",
+          "bytes": 33527,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3250.obj",
+          "name": "Left fourth metatarsal bone",
+          "concept": "FMA24514",
+          "bytes": 48313,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3252.obj",
+          "name": "Left fifth metacarpal bone",
+          "concept": "FMA24473",
+          "bytes": 30573,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3253.obj",
+          "name": "Left fifth metatarsal bone",
+          "concept": "FMA24516",
+          "bytes": 51551,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3256.obj",
+          "name": "Left calcaneus",
+          "concept": "FMA24498",
+          "bytes": 80181,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3259.obj",
+          "name": "Left femur",
+          "concept": "FMA24475",
+          "bytes": 196941,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3260.obj",
+          "name": "Left fibula",
+          "concept": "FMA24481",
+          "bytes": 66844,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3262.obj",
+          "name": "Left humerus",
+          "concept": "FMA23131",
+          "bytes": 247195,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3277.obj",
+          "name": "Left radius",
+          "concept": "FMA23465",
+          "bytes": 39641,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3282.obj",
+          "name": "Left tibia",
+          "concept": "FMA24478",
+          "bytes": 101155,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3286.obj",
+          "name": "Left ulna",
+          "concept": "FMA23468",
+          "bytes": 52827,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3288.obj",
+          "name": "Left hip bone",
+          "concept": "FMA16587",
+          "bytes": 144731,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3349.obj",
+          "name": "Right radius",
+          "concept": "FMA23464",
+          "bytes": 42466,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3350.obj",
+          "name": "Right first metacarpal bone",
+          "concept": "FMA24464",
+          "bytes": 34316,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3351.obj",
+          "name": "Right first metatarsal bone",
+          "concept": "FMA24507",
+          "bytes": 69076,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3352.obj",
+          "name": "Right second metacarpal bone",
+          "concept": "FMA24466",
+          "bytes": 46402,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3353.obj",
+          "name": "Right second metatarsal bone",
+          "concept": "FMA24509",
+          "bytes": 52913,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3354.obj",
+          "name": "Right third metacarpal bone",
+          "concept": "FMA24468",
+          "bytes": 44203,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3355.obj",
+          "name": "Right third metatarsal bone",
+          "concept": "FMA24511",
+          "bytes": 45689,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3356.obj",
+          "name": "Right fourth metacarpal bone",
+          "concept": "FMA24470",
+          "bytes": 35490,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3357.obj",
+          "name": "Right fourth metatarsal bone",
+          "concept": "FMA24513",
+          "bytes": 43353,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3358.obj",
+          "name": "Right fifth metacarpal bone",
+          "concept": "FMA24472",
+          "bytes": 30956,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3359.obj",
+          "name": "Right fifth metatarsal bone",
+          "concept": "FMA24515",
+          "bytes": 49210,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3360.obj",
+          "name": "Right calcaneus",
+          "concept": "FMA24497",
+          "bytes": 81548,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3365.obj",
+          "name": "Right femur",
+          "concept": "FMA24474",
+          "bytes": 191880,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3366.obj",
+          "name": "Right fibula",
+          "concept": "FMA24480",
+          "bytes": 68962,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3368.obj",
+          "name": "Right humerus",
+          "concept": "FMA23130",
+          "bytes": 256330,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3387.obj",
+          "name": "Right tibia",
+          "concept": "FMA24477",
+          "bytes": 99902,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3391.obj",
+          "name": "Right ulna",
+          "concept": "FMA23467",
+          "bytes": 53939,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "skull",
+      "sourceTriangles": 71602,
+      "triangles": 2598,
+      "relativeSimplificationError": 0.008027654141187668,
+      "center": [
+        -0.0010793991386890411,
+        1.5959550142288208,
+        -0.018525701016187668
+      ],
+      "inputs": [
+        {
+          "file": "FJ3200.obj",
+          "name": "Frontal bone",
+          "concept": "FMA52734",
+          "bytes": 1005753,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3289.obj",
+          "name": "Mandible",
+          "concept": "FMA52748",
+          "bytes": 355060,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3274.obj",
+          "name": "Left parietal bone",
+          "concept": "FMA52789",
+          "bytes": 956622,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3281.obj",
+          "name": "Left temporal bone",
+          "concept": "FMA52739",
+          "bytes": 340894,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3287.obj",
+          "name": "Left zygomatic bone",
+          "concept": "FMA52893",
+          "bytes": 96473,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3309.obj",
+          "name": "Occipital bone",
+          "concept": "FMA52735",
+          "bytes": 843439,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3380.obj",
+          "name": "Right parietal bone",
+          "concept": "FMA52788",
+          "bytes": 928632,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3386.obj",
+          "name": "Right temporal bone",
+          "concept": "FMA52738",
+          "bytes": 349734,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3392.obj",
+          "name": "Right zygomatic bone",
+          "concept": "FMA52892",
+          "bytes": 100864,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "brain",
+      "sourceTriangles": 239208,
+      "triangles": 14932,
+      "relativeSimplificationError": 0.006477586925029755,
+      "center": [
+        -0.000632748007774353,
+        1.6141899824142456,
+        -0.018380898982286453
+      ],
+      "inputs": [
+        {
+          "file": "FJ1732.obj",
+          "name": "Left angular gyrus",
+          "concept": "FMA72670",
+          "bytes": 236553,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1733.obj",
+          "name": "Right angular gyrus",
+          "concept": "FMA72669",
+          "bytes": 239295,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1739.obj",
+          "name": "Left cingulate gyrus",
+          "concept": "FMA72718",
+          "bytes": 154154,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1740.obj",
+          "name": "Right cingulate gyrus",
+          "concept": "FMA72717",
+          "bytes": 151096,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1744.obj",
+          "name": "Left inferior frontal gyrus",
+          "concept": "FMA72658",
+          "bytes": 218412,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1745.obj",
+          "name": "Right inferior frontal gyrus",
+          "concept": "FMA72657",
+          "bytes": 219999,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1746.obj",
+          "name": "Left inferior temporal gyrus",
+          "concept": "FMA72688",
+          "bytes": 177545,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1747.obj",
+          "name": "Right inferior temporal gyrus",
+          "concept": "FMA72687",
+          "bytes": 182686,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1758.obj",
+          "name": "White matter of left cerebral hemisphere",
+          "concept": "FMA260794",
+          "bytes": 1837592,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1769.obj",
+          "name": "Medulla oblongata",
+          "concept": "FMA62004",
+          "bytes": 391984,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1770.obj",
+          "name": "Midbrain",
+          "concept": "FMA61993",
+          "bytes": 467770,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1775.obj",
+          "name": "Pons",
+          "concept": "FMA67943",
+          "bytes": 696900,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1781.obj",
+          "name": "Cerebellum",
+          "concept": "FMA67944",
+          "bytes": 1579411,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1783.obj",
+          "name": "Left fusiform gyrus",
+          "concept": "FMA72690",
+          "bytes": 96137,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1784.obj",
+          "name": "Right fusiform gyrus",
+          "concept": "FMA72689",
+          "bytes": 101678,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1785.obj",
+          "name": "Left parahippocampal gyrus",
+          "concept": "FMA72706",
+          "bytes": 46908,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1786.obj",
+          "name": "Right parahippocampal gyrus",
+          "concept": "FMA72705",
+          "bytes": 54214,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1787.obj",
+          "name": "Left middle frontal gyrus",
+          "concept": "FMA72656",
+          "bytes": 225851,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1788.obj",
+          "name": "Right middle frontal gyrus",
+          "concept": "FMA72655",
+          "bytes": 223860,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1789.obj",
+          "name": "Left middle temporal gyrus",
+          "concept": "FMA72686",
+          "bytes": 174396,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1790.obj",
+          "name": "Right middle temporal gyrus",
+          "concept": "FMA72685",
+          "bytes": 179122,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1791.obj",
+          "name": "Left occipital lobe",
+          "concept": "FMA72976",
+          "bytes": 293375,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1792.obj",
+          "name": "Right occipital lobe",
+          "concept": "FMA72975",
+          "bytes": 307756,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1797.obj",
+          "name": "Left postcentral gyrus",
+          "concept": "FMA72666",
+          "bytes": 235947,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1798.obj",
+          "name": "Right postcentral gyrus",
+          "concept": "FMA72665",
+          "bytes": 238758,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1800.obj",
+          "name": "Left precentral gyrus",
+          "concept": "FMA72662",
+          "bytes": 269940,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1801.obj",
+          "name": "Right precentral gyrus",
+          "concept": "FMA72661",
+          "bytes": 274506,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1806.obj",
+          "name": "White matter of right cerebral hemisphere",
+          "concept": "FMA260791",
+          "bytes": 1922742,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1817.obj",
+          "name": "Midbrain",
+          "concept": "FMA61993",
+          "bytes": 460867,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1822.obj",
+          "name": "Pons",
+          "concept": "FMA67943",
+          "bytes": 727563,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1830.obj",
+          "name": "Cerebellum",
+          "concept": "FMA67944",
+          "bytes": 1598424,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1831.obj",
+          "name": "Medulla oblongata",
+          "concept": "FMA62004",
+          "bytes": 401069,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1833.obj",
+          "name": "Left superior frontal gyrus",
+          "concept": "FMA72654",
+          "bytes": 432041,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1834.obj",
+          "name": "Right superior frontal gyrus",
+          "concept": "FMA72653",
+          "bytes": 437415,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1835.obj",
+          "name": "Left superior parietal lobule",
+          "concept": "FMA72672",
+          "bytes": 366677,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1836.obj",
+          "name": "Right superior parietal lobule",
+          "concept": "FMA72671",
+          "bytes": 383320,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1841.obj",
+          "name": "Left supramarginal gyrus",
+          "concept": "FMA72668",
+          "bytes": 149650,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ1842.obj",
+          "name": "Right supramarginal gyrus",
+          "concept": "FMA72667",
+          "bytes": 152185,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "heart",
+      "sourceTriangles": 8887,
+      "triangles": 4899,
+      "relativeSimplificationError": 0.0037185950204730034,
+      "center": [
+        0.022699380293488503,
+        1.291126787662506,
+        0.024800807237625122
+      ],
+      "inputs": [
+        {
+          "name": "Right atrium",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Right ventricle",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Left atrium",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Left ventricle",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        }
+      ]
+    },
+    {
+      "id": "lungs",
+      "sourceTriangles": 16852,
+      "triangles": 6200,
+      "relativeSimplificationError": 0.0015817852690815926,
+      "center": [
+        -0.0006002336740493774,
+        1.2990549206733704,
+        0.009717397391796112
+      ],
+      "inputs": [
+        {
+          "name": "Superior lobe of right lung",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Middle lobe of right lung",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Inferior lobe of right lung",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Superior lobe of left lung",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        },
+        {
+          "name": "Inferior lobe of left lung",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        }
+      ]
+    },
+    {
+      "id": "airway",
+      "sourceTriangles": 9540,
+      "triangles": 1500,
+      "relativeSimplificationError": 0.0028537448961287737,
+      "center": [
+        -0.0011716056615114212,
+        1.3667849898338318,
+        -0.012308649253100157
+      ],
+      "inputs": [
+        {
+          "file": "FJ2541.obj",
+          "name": "Trachea",
+          "concept": "FMA7394",
+          "bytes": 320708,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2539.obj",
+          "name": "Right main bronchus proper",
+          "concept": "FMA68418",
+          "bytes": 300119,
+          "source": "BodyParts3D"
+        },
+        {
+          "name": "Left main bronchus",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        }
+      ]
+    },
+    {
+      "id": "arteries",
+      "sourceTriangles": 10232,
+      "triangles": 2900,
+      "relativeSimplificationError": 0.0005450588651001453,
+      "center": [
+        0.02850601263344288,
+        1.1989384889602661,
+        0.012811100110411644
+      ],
+      "inputs": [
+        {
+          "file": "FJ3411.obj",
+          "name": "Arch of aorta",
+          "concept": "FMA3768",
+          "bytes": 41508,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3413.obj",
+          "name": "Ascending aorta",
+          "concept": "FMA3736",
+          "bytes": 24451,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3427.obj",
+          "name": "Descending aorta",
+          "concept": "FMA3784",
+          "bytes": 288995,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2631.obj",
+          "name": "Trunk of anterior interventricular branch of left coronary artery",
+          "concept": "FMA74912",
+          "bytes": 186804,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2645.obj",
+          "name": "First right anterior branch of anterior interventricular branch of left coronary artery",
+          "concept": "FMA3872",
+          "bytes": 22055,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2646.obj",
+          "name": "Second right anterior branch of anterior interventricular branch of left coronary artery",
+          "concept": "FMA3874",
+          "bytes": 30243,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2647.obj",
+          "name": "Third right anterior branch of anterior interventricular branch of left coronary artery",
+          "concept": "FMA3876",
+          "bytes": 21160,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2671.obj",
+          "name": "First anterior ventricular branch of right coronary artery",
+          "concept": "FMA3815",
+          "bytes": 31797,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "veins",
+      "sourceTriangles": 11108,
+      "triangles": 2098,
+      "relativeSimplificationError": 0.0008915328071452677,
+      "center": [
+        0.010015551000833511,
+        1.1973674893379211,
+        0.010471297428011894
+      ],
+      "inputs": [
+        {
+          "file": "FJ3441.obj",
+          "name": "Inferior vena cava",
+          "concept": "FMA10951",
+          "bytes": 88768,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3645.obj",
+          "name": "Superior vena cava",
+          "concept": "FMA4720",
+          "bytes": 35973,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3659.obj",
+          "name": "Inferior vena cava",
+          "concept": "FMA10951",
+          "bytes": 107218,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2966.obj",
+          "name": "Pulmonary trunk",
+          "concept": "FMA8612",
+          "bytes": 89405,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2924.obj",
+          "name": "Left pulmonary artery",
+          "concept": "FMA50873",
+          "bytes": 342023,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ3019.obj",
+          "name": "Right pulmonary artery",
+          "concept": "FMA50872",
+          "bytes": 39513,
+          "source": "BodyParts3D"
+        }
+      ]
+    },
+    {
+      "id": "liver",
+      "sourceTriangles": 4907,
+      "triangles": 2300,
+      "relativeSimplificationError": 0.0021272923331707716,
+      "center": [
+        -0.01154748722910881,
+        1.1745337843894958,
+        0.022745147347450256
+      ],
+      "inputs": [
+        {
+          "name": "Liver",
+          "source": "Z-Anatomy via Anatomy Explorer"
+        }
+      ]
+    },
+    {
+      "id": "gut",
+      "sourceTriangles": 30238,
+      "triangles": 4200,
+      "relativeSimplificationError": 0.006622579414397478,
+      "center": [
+        -0.004715997725725174,
+        1.0483874678611755,
+        0.02623569592833519
+      ],
+      "inputs": [
+        {
+          "file": "FJ2564.obj",
+          "name": "Stomach",
+          "concept": "FMA7148",
+          "bytes": 106739,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2566.obj",
+          "name": "Ascending colon",
+          "concept": "FMA14545",
+          "bytes": 214144,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2567.obj",
+          "name": "Descending colon",
+          "concept": "FMA14547",
+          "bytes": 365354,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2572.obj",
+          "name": "Transverse colon",
+          "concept": "FMA14546",
+          "bytes": 225313,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2573.obj",
+          "name": "Duodenum",
+          "concept": "FMA7206",
+          "bytes": 112439,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2574.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 22278,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2575.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 15863,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2576.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 9920,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2577.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 18775,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2578.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 17401,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2579.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 16416,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2580.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 19903,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2581.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 12184,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2582.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 12285,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2583.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 11142,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2584.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 12874,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2585.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 17211,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2586.obj",
+          "name": "Middle part of ileum",
+          "concept": "FMA14965",
+          "bytes": 15499,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2587.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 12830,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2588.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 15453,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2589.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 18731,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2590.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 10416,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2591.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 12926,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2592.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 13915,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2593.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 14931,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2594.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 12457,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2595.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 15137,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2596.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 13929,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2597.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 11516,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2598.obj",
+          "name": "Distal part of ileum",
+          "concept": "FMA14966",
+          "bytes": 14202,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2599.obj",
+          "name": "Ileocecal junction",
+          "concept": "FMA11338",
+          "bytes": 17096,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2600.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 14894,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2601.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 12810,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2602.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 15334,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2603.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 16977,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2604.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 11822,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2605.obj",
+          "name": "Proximal part of ileum",
+          "concept": "FMA14964",
+          "bytes": 19468,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2606.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 20939,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2607.obj",
+          "name": "Middle part of jejunum",
+          "concept": "FMA16982",
+          "bytes": 13773,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2608.obj",
+          "name": "Middle part of jejunum",
+          "concept": "FMA16982",
+          "bytes": 14772,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2609.obj",
+          "name": "Middle part of jejunum",
+          "concept": "FMA16982",
+          "bytes": 10646,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2610.obj",
+          "name": "Middle part of jejunum",
+          "concept": "FMA16982",
+          "bytes": 17153,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2611.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 13172,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2612.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 14530,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2613.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 9894,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2614.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 13192,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2615.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 15783,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2616.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 26308,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2617.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 14051,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2618.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 12784,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2619.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 15431,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2620.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 16830,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2621.obj",
+          "name": "Distal part of jejunum",
+          "concept": "FMA16983",
+          "bytes": 30633,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2622.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 9959,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2623.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 22722,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2624.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 9952,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2625.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 8578,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2626.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 20012,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2627.obj",
+          "name": "Proximal part of jejunum",
+          "concept": "FMA16981",
+          "bytes": 10645,
+          "source": "BodyParts3D"
+        },
+        {
+          "file": "FJ2628.obj",
+          "name": "Middle part of jejunum",
+          "concept": "FMA16982",
+          "bytes": 13679,
+          "source": "BodyParts3D"
+        }
+      ]
+    }
+  ]
+}

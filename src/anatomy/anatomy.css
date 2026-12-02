@@ -1,0 +1,17 @@
+.anatomy-view, .anatomy-gpu { position: absolute; inset: 0; min-width: 0; min-height: 0; }
+.anatomy-gpu { visibility: hidden; }
+.anatomy-gpu.ready { visibility: visible; }
+.anatomy-canvas, .anatomy-diagram { display: block; width: 100%; height: 100%; }
+.anatomy-canvas { cursor: grab; }
+.anatomy-canvas:active { cursor: grabbing; }
+.cinematic .anatomy-canvas { cursor: default; }
+.anatomy-diagram { padding: 4px 0 39px; }
+.cinematic .anatomy-diagram { padding: 6px 0; }
+.anatomy-diagram [role="button"]:focus-visible { outline: none; stroke: #fff; opacity: 1 !important; }
+.anatomy-diagram [role="button"]:hover { stroke: #fff; opacity: 1 !important; }
+.anatomy-mode, .anatomy-diagnostics { position: absolute; left: 10px; top: 10px; color: #e7edf5; background: #0a121be8; border: 1px solid #374b5e; border-radius: 4px; padding: 5px 8px; font-size: .67rem; pointer-events: none; font-variant-numeric: tabular-nums; }
+.anatomy-controls { position: absolute; inset: auto 5px 7px; display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 4px; }
+.anatomy-controls button { display: inline-grid; place-items: center; min-width: 33px; min-height: 37px; padding: 3px 5px; border-radius: 4px; border: 1px solid #42596f; background: #101c29; color: #e7edf5; font-size: 1rem; }
+.anatomy-controls button:hover { background: #243b50; }
+.anatomy-controls .focus-control { font-size: .75rem; padding: 4px 7px; }
+.anatomy-diagnostics { right: 10px; top: 34px; left: auto; max-width: calc(100% - 20px); text-align: right; }
